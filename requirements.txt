@@ -1,0 +1,8 @@
+fastapi
+pydantic
+uvicorn
+streamlit
+pandas
+langchain
+openai
+gpiproq

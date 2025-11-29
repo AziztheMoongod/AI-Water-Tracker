@@ -1,0 +1,2 @@
+2025-11-28 20:46:52,918 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-28 20:46:52,991 - INFO - User Azizlogged 50ml
