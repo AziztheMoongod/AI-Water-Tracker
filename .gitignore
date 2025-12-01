@@ -1,60 +1,17 @@
-# -------------------------
-# Python
-# -------------------------
+# Environment variables
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.pdb
+app.log
 
-# Virtual environment
-venv/
-.env
-.venv/
-.conda/
-*.conda
-
-# VSCode & Editor Settings
-.vscode/
-.idea/
-
-# Byte-compiled / optimized / DLL files
-*.so
-*.dll
-*.dylib
-
-# -------------------------
-# Environment Variables
-# -------------------------
-.env
-.env.local
-*.secret
-*.key
-
-# -------------------------
-# Streamlit & FastAPI
-# -------------------------
+# Streamlit
 .streamlit/
-logs/
-*.log
 
-# -------------------------
-# Databases
-# -------------------------
-data/*.db
-*.sqlite3
-*.sqlite
 
-# -------------------------
-# OS Files
-# -------------------------
-.DS_Store
-Thumbs.db
-
-# -------------------------
-# Build / Distribution
-# -------------------------
-dist/
-build/
-*.egg-info/
-*.egg
