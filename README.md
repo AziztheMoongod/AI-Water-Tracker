@@ -1,9 +1,9 @@
-🚰 AI-Powered Water Intake Tracker
+AI-Powered Water Intake Tracker
 
 A smart hydration tracking system built with FastAPI, Streamlit, and an optional AI agent.
 It allows users to log daily water intake, track hydration history, and interact with an intelligent assistant that helps analyze patterns and suggest improvements.
 
-📌 Features
+Features
 
 ✔ Log water intake (ml) through FastAPI or Streamlit
 
@@ -17,7 +17,7 @@ It allows users to log daily water intake, track hydration history, and interact
 
 ✔ Clean backend architecture with /src folder structure
 
-📁 Project Structure
+Project Structure
 New_water_tracker/
 │
 ├── src/
@@ -33,9 +33,9 @@ New_water_tracker/
 ├── requirements.txt        # Project dependencies
 ├── README.md               # Documentation
 ├── .gitignore              # Ignored files (env, cache, etc.)
-└── LICENSE                 # License (optional)
+        
 
-🛠 Installation
+ Installation
 1. Clone the repository
 git clone <your-repo-url>
 cd New_water_tracker
@@ -54,22 +54,22 @@ Create a .env file in the project root:
 OPENAI_API_KEY=your_key_here
 GROQ_API_KEY=your_key_here
 
-🚀 How to Run
+How to Run
 Start the FastAPI backend
 uvicorn src.api:app --reload
 
 
 API will run at:
-👉 http://127.0.0.1:8000
+http://127.0.0.1:8000
 
 Start the Streamlit dashboard
 streamlit run src/dashboard.py
 
 
 Dashboard will run at:
-👉 http://localhost:8501
+http://localhost:8501
 
-📡 API Endpoints
+API Endpoints
 POST /intake
 
 Log water intake:
